@@ -1,0 +1,1371 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>丁冬哚哚理伦片_丁冬哚哚原创影像_丁冬哚哚高清视频平台</title>
+<meta name="description" content="丁冬哚哚理伦片官方网站，专注丁冬哚哚品牌原创高清影像与专业内容生态，汇聚优质创作者与真实社区口碑，持续运营值得信赖的视频内容平台。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231b1f2a'/%3E%3Ccircle cx='22' cy='26' r='7' fill='%23ff6b4a'/%3E%3Ccircle cx='42' cy='26' r='7' fill='%23ffd34d'/%3E%3Cpath d='M22 40h20M26 50h12' stroke='%23f4f2ec' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>
+  :root{
+    --bg:#11141c;
+    --bg2:#181d28;
+    --panel:#1f2533;
+    --ink:#f2f0e9;
+    --muted:#a3abbb;
+    --line:rgba(255,255,255,.10);
+    --acc:#ff6b4a;
+    --acc2:#ffd34d;
+    --acc3:#4ad6c4;
+    --radius:16px;
+    --head-h:112px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    background:
+      radial-gradient(1200px 600px at 85% -10%, rgba(255,107,74,.18), transparent 60%),
+      radial-gradient(900px 500px at 0% 20%, rgba(74,214,196,.10), transparent 60%),
+      var(--bg);
+    color:var(--ink);
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;display:block;}
+  a{color:inherit;text-decoration:none;}
+  h1,h2,h3,h4{line-height:1.3;margin:0;}
+  ul{margin:0;padding:0;list-style:none;}
+  button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit;}
+  .wrap{width:min(1180px,92vw);margin:0 auto;}
+  .anchor-offset{scroll-margin-top:calc(var(--head-h) + 12px);}
+
+  /* ---------- 吸顶区：公告条 + 页头 ---------- */
+  .sticky-top{
+    position:sticky;top:0;z-index:80;
+  }
+  .notice{
+    background:linear-gradient(90deg,#ff6b4a,#ff8a3d 55%,#ffd34d);
+    color:#1a1408;
+    font-size:13.5px;
+    font-weight:600;
+  }
+  .notice .wrap{
+    display:flex;align-items:center;gap:12px;
+    padding:8px 0;overflow:hidden;
+  }
+  .notice .tag{
+    flex:0 0 auto;background:#1a1408;color:#ffd34d;
+    font-size:11.5px;letter-spacing:.08em;padding:2px 8px;border-radius:999px;
+  }
+  .notice-track{
+    position:relative;flex:1 1 auto;min-width:0;height:22px;overflow:hidden;
+  }
+  .notice-track span{
+    position:absolute;inset:0;display:flex;align-items:center;
+    white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+    opacity:0;transform:translateY(100%);
+    transition:opacity .45s ease, transform .45s ease;
+  }
+  .notice-track span.on{opacity:1;transform:translateY(0);}
+  .notice-track span b{text-decoration:underline;text-underline-offset:3px;}
+
+  header.site{
+    background:rgba(17,20,28,.92);
+    backdrop-filter:blur(14px);
+    border-bottom:1px solid var(--line);
+  }
+  .head-inner{
+    display:flex;align-items:center;gap:22px;
+    padding:14px 0;
+  }
+  .brand{display:flex;align-items:center;gap:10px;flex:0 0 auto;}
+  .brand svg{width:38px;height:38px;}
+  .brand-name{font-size:20px;font-weight:800;letter-spacing:.04em;}
+  .brand-name small{display:block;font-size:10.5px;font-weight:500;color:var(--muted);letter-spacing:.22em;}
+  nav.main{flex:1 1 auto;}
+  nav.main ul{display:flex;gap:4px;flex-wrap:wrap;}
+  nav.main a{
+    display:block;padding:7px 13px;border-radius:999px;
+    font-size:14.5px;color:var(--muted);transition:.22s;
+  }
+  nav.main a:hover{color:var(--ink);background:rgba(255,255,255,.07);}
+  .head-tools{display:flex;align-items:center;gap:10px;flex:0 0 auto;}
+  .search{
+    display:flex;align-items:center;gap:8px;
+    background:var(--panel);border:1px solid var(--line);
+    border-radius:999px;padding:6px 6px 6px 14px;
+    transition:.22s;
+  }
+  .search:focus-within{border-color:var(--acc);box-shadow:0 0 0 3px rgba(255,107,74,.16);}
+  .search input{
+    width:150px;background:none;border:none;outline:none;
+    color:var(--ink);font-size:13.5px;font-family:inherit;
+  }
+  .search input::placeholder{color:#6f7889;}
+  .search button{
+    background:var(--acc);color:#191206;font-weight:700;font-size:12.5px;
+    padding:5px 12px;border-radius:999px;transition:.2s;
+  }
+  .search button:hover{background:var(--acc2);}
+  .btn-ghost{
+    border:1px solid var(--line);border-radius:999px;
+    padding:7px 15px;font-size:13.5px;color:var(--muted);transition:.2s;
+  }
+  .btn-ghost:hover{color:var(--ink);border-color:var(--acc);}
+  .burger{
+    display:none;width:42px;height:42px;border-radius:12px;
+    border:1px solid var(--line);align-items:center;justify-content:center;
+  }
+  .burger span{display:block;width:18px;height:2px;background:var(--ink);position:relative;}
+  .burger span::before,.burger span::after{
+    content:"";position:absolute;left:0;width:18px;height:2px;background:var(--ink);transition:.25s;
+  }
+  .burger span::before{top:-6px;}
+  .burger span::after{top:6px;}
+  .search-feedback{
+    display:none;margin:0 0 12px;padding:10px 16px;border-radius:12px;
+    background:var(--panel);border:1px solid var(--line);
+    font-size:13.5px;color:var(--muted);
+  }
+  .search-feedback.show{display:block;animation:fadein .3s;}
+  @keyframes fadein{from{opacity:0;transform:translateY(-4px);}to{opacity:1;transform:none;}}
+
+  /* ---------- 首屏 ---------- */
+  .hero{padding:60px 0 40px;}
+  .hero-grid{
+    display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,.98fr);
+    gap:48px;align-items:center;
+  }
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:8px;
+    font-size:12px;letter-spacing:.16em;color:var(--acc2);
+    border:1px solid rgba(255,211,77,.35);
+    padding:5px 12px;border-radius:999px;margin-bottom:22px;
+  }
+  .eyebrow i{width:6px;height:6px;border-radius:50%;background:var(--acc);display:block;}
+  h1{
+    font-size:clamp(30px,4.2vw,50px);
+    letter-spacing:-.01em;line-height:1.16;margin-bottom:20px;
+  }
+  h1 em{font-style:normal;color:var(--acc);}
+  .lead{font-size:16.5px;color:var(--muted);margin-bottom:20px;max-width:56ch;}
+  .intro-block{
+    border-left:3px solid var(--acc);
+    background:linear-gradient(90deg,rgba(255,107,74,.10),transparent 80%);
+    padding:14px 18px;border-radius:0 12px 12px 0;
+    font-size:14.5px;color:#d3d8e2;margin-bottom:24px;
+  }
+  .intro-block b{color:var(--acc2);font-weight:700;}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:30px;}
+  .btn-main{
+    background:var(--acc);color:#1a1206;font-weight:800;font-size:14.5px;
+    padding:12px 26px;border-radius:999px;transition:.22s;
+    box-shadow:0 10px 26px -12px rgba(255,107,74,.9);
+  }
+  .btn-main:hover{transform:translateY(-2px);background:var(--acc2);}
+  .btn-line{
+    padding:12px 24px;border-radius:999px;font-size:14.5px;font-weight:600;
+    border:1px solid rgba(255,255,255,.22);transition:.22s;
+  }
+  .btn-line:hover{border-color:var(--acc3);color:var(--acc3);}
+  .stats{
+    display:grid;grid-template-columns:repeat(3,minmax(0,1fr));
+    gap:14px;border-top:1px solid var(--line);padding-top:22px;
+  }
+  .stat b{display:block;font-size:26px;font-weight:800;color:var(--acc2);letter-spacing:-.02em;}
+  .stat span{font-size:12.5px;color:var(--muted);}
+  .hero-visual{position:relative;}
+  .hero-visual .frame{
+    border-radius:22px;overflow:hidden;border:1px solid var(--line);
+    box-shadow:0 40px 80px -40px rgba(0,0,0,.9);
+    aspect-ratio:16/11;
+  }
+  .hero-visual .frame img{width:100%;height:100%;object-fit:cover;}
+  .hero-caption{
+    margin-top:14px;display:flex;align-items:center;justify-content:space-between;
+    font-size:12.5px;color:var(--muted);gap:12px;
+  }
+  .hero-caption strong{color:var(--ink);font-weight:600;}
+
+  /* ---------- 通用 section ---------- */
+  section{padding:64px 0;}
+  .sec-head{
+    display:flex;align-items:flex-end;justify-content:space-between;
+    gap:20px;margin-bottom:34px;flex-wrap:wrap;
+  }
+  .sec-head h2{font-size:clamp(23px,2.6vw,32px);letter-spacing:-.01em;}
+  .sec-head h2 span{color:var(--acc);}
+  .sec-head p{margin:6px 0 0;color:var(--muted);font-size:14.5px;max-width:60ch;}
+  .kicker{font-size:12px;letter-spacing:.2em;color:var(--acc3);margin-bottom:8px;display:block;}
+
+  /* ---------- 焦点 + 视频列表 ---------- */
+  .focus-grid{
+    display:grid;grid-template-columns:minmax(0,1.18fr) minmax(0,.82fr);
+    gap:30px;align-items:start;
+  }
+  .focus-card{
+    border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;background:var(--bg2);transition:.28s;
+  }
+  .focus-card:hover{transform:translateY(-4px);border-color:rgba(255,107,74,.5);}
+  .focus-card .thumb{position:relative;aspect-ratio:16/9;overflow:hidden;}
+  .focus-card .thumb img{width:100%;height:100%;object-fit:cover;transition:.5s;}
+  .focus-card:hover .thumb img{transform:scale(1.04);}
+  .play-badge{
+    position:absolute;left:14px;bottom:14px;
+    display:flex;align-items:center;gap:7px;
+    background:rgba(12,14,20,.82);border:1px solid rgba(255,255,255,.2);
+    padding:5px 12px;border-radius:999px;font-size:12px;font-weight:600;
+    backdrop-filter:blur(6px);
+  }
+  .play-badge svg{width:12px;height:12px;}
+  .focus-body{padding:22px 24px 24px;}
+  .tagrow{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:12px;}
+  .tag{
+    font-size:11.5px;padding:3px 9px;border-radius:999px;
+    background:rgba(255,107,74,.14);color:#ff9d84;border:1px solid rgba(255,107,74,.25);
+  }
+  .tag.t2{background:rgba(74,214,196,.12);color:#7fe4d6;border-color:rgba(74,214,196,.25);}
+  .focus-body h3{font-size:20px;margin-bottom:10px;}
+  .focus-body p{font-size:14px;color:var(--muted);margin:0 0 16px;}
+  .meta-row{
+    display:flex;align-items:center;gap:14px;flex-wrap:wrap;
+    font-size:12.5px;color:var(--muted);
+    border-top:1px dashed var(--line);padding-top:14px;
+  }
+  .avatar-xs{
+    width:26px;height:26px;border-radius:50%;display:grid;place-items:center;
+    font-size:11.5px;font-weight:800;color:#131720;flex:0 0 auto;
+  }
+  .who{display:flex;align-items:center;gap:8px;}
+  .actions{display:flex;gap:8px;margin-left:auto;}
+  .act{
+    display:inline-flex;align-items:center;gap:5px;
+    border:1px solid var(--line);border-radius:999px;
+    padding:5px 11px;font-size:12px;color:var(--muted);transition:.2s;
+  }
+  .act:hover{color:var(--ink);border-color:var(--acc);}
+  .act.liked{color:var(--acc);border-color:rgba(255,107,74,.6);background:rgba(255,107,74,.12);}
+  .act.saved{color:var(--acc2);border-color:rgba(255,211,77,.55);background:rgba(255,211,77,.1);}
+
+  .vlist{display:flex;flex-direction:column;gap:14px;}
+  .vitem{
+    display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;
+    align-items:start;
+    border:1px solid var(--line);border-radius:14px;
+    background:var(--bg2);padding:16px 18px;transition:.22s;
+  }
+  .vitem:hover{border-color:rgba(74,214,196,.42);transform:translateX(3px);}
+  .vitem h4{font-size:15.5px;margin-bottom:6px;overflow-wrap:anywhere;}
+  .vitem p{font-size:12.8px;color:var(--muted);margin:0 0 9px;}
+  .vitem .meta-row{border-top:none;padding-top:0;font-size:12px;gap:10px;}
+  .idx{
+    font-size:15px;font-weight:800;color:rgba(255,255,255,.18);
+    font-family:ui-monospace,monospace;line-height:1;padding-top:2px;
+  }
+
+  /* ---------- 专题 ---------- */
+  .topic-grid{
+    display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;
+  }
+  .topic{
+    border:1px solid var(--line);border-radius:var(--radius);
+    background:linear-gradient(160deg,var(--panel),var(--bg2));
+    padding:24px 22px;display:flex;flex-direction:column;gap:14px;transition:.26s;
+  }
+  .topic:hover{transform:translateY(-5px);border-color:rgba(255,211,77,.45);}
+  .topic .status{
+    font-size:11px;letter-spacing:.06em;color:var(--acc3);
+    border:1px solid rgba(74,214,196,.35);border-radius:999px;
+    padding:2px 9px;align-self:flex-start;
+  }
+  .topic h3{font-size:18px;}
+  .topic > p{font-size:13.5px;color:var(--muted);margin:0;}
+  .topic ul{display:flex;flex-direction:column;gap:8px;border-top:1px dashed var(--line);padding-top:14px;}
+  .topic ul li{font-size:13px;color:#cdd3de;display:flex;gap:8px;}
+  .topic ul li::before{content:"›";color:var(--acc);font-weight:800;}
+
+  /* ---------- 数据榜单 ---------- */
+  .board-wrap{
+    display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:26px;
+  }
+  .board{
+    border:1px solid var(--line);border-radius:var(--radius);
+    background:var(--bg2);padding:22px 24px;
+  }
+  .board h3{font-size:17px;margin-bottom:16px;display:flex;align-items:center;gap:9px;}
+  .board h3 i{width:8px;height:8px;border-radius:2px;background:var(--acc);display:block;}
+  .board ol{counter-reset:rank;display:flex;flex-direction:column;gap:12px;}
+  .board ol li{
+    display:flex;align-items:center;gap:12px;font-size:13.8px;
+    border-bottom:1px dashed rgba(255,255,255,.07);padding-bottom:11px;
+  }
+  .board ol li:last-child{border-bottom:none;padding-bottom:0;}
+  .board ol li::before{
+    counter-increment:rank;content:counter(rank,decimal-leading-zero);
+    font-family:ui-monospace,monospace;font-weight:800;font-size:13px;
+    color:var(--muted);flex:0 0 auto;
+  }
+  .board ol li:nth-child(1)::before{color:var(--acc2);}
+  .board ol li:nth-child(2)::before{color:#ffb08f;}
+  .board ol li:nth-child(3)::before{color:var(--acc3);}
+  .board ol li span{margin-left:auto;color:var(--muted);font-size:12px;flex:0 0 auto;}
+
+  /* ---------- 创作者 ---------- */
+  .author-grid{
+    display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;
+  }
+  .author{
+    display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;
+    border:1px solid var(--line);border-radius:var(--radius);
+    background:var(--bg2);padding:22px;transition:.26s;
+  }
+  .author:hover{border-color:rgba(74,214,196,.4);background:#1c2230;}
+  .avatar{
+    width:62px;height:62px;border-radius:18px;display:grid;place-items:center;
+    font-weight:800;font-size:21px;color:#12151d;flex:0 0 auto;
+    box-shadow:inset 0 0 0 1px rgba(255,255,255,.18);
+  }
+  .author h3{font-size:16.5px;margin-bottom:3px;}
+  .author .field{font-size:12px;color:var(--acc3);margin-bottom:8px;}
+  .author p{font-size:13px;color:var(--muted);margin:0 0 10px;}
+  .author .nums{display:flex;gap:14px;font-size:12px;color:var(--muted);flex-wrap:wrap;}
+  .author .nums b{color:var(--ink);font-weight:700;}
+  .link-more{
+    font-size:12.5px;color:var(--acc);border-bottom:1px solid transparent;
+    transition:.2s;font-weight:600;background:none;padding:0;
+  }
+  .link-more:hover{border-color:var(--acc);}
+
+  /* ---------- 评价 ---------- */
+  .quotes{
+    display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;
+  }
+  .quote{
+    border:1px solid var(--line);border-radius:14px;
+    padding:20px 22px;background:linear-gradient(170deg,var(--panel),transparent);
+    position:relative;
+  }
+  .quote::before{
+    content:"“";position:absolute;right:18px;top:2px;
+    font-size:52px;color:rgba(255,107,74,.22);line-height:1;font-family:Georgia,serif;
+  }
+  .quote p{font-size:14px;margin:0 0 14px;color:#dbe0ea;}
+  .quote .from{display:flex;align-items:center;gap:10px;font-size:12.5px;color:var(--muted);}
+  .stars{color:var(--acc2);letter-spacing:2px;font-size:12px;}
+
+  /* ---------- 企业动态 ---------- */
+  .news-list{display:flex;flex-direction:column;gap:0;}
+  .news{
+    display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:20px;
+    align-items:baseline;padding:20px 4px;border-bottom:1px solid var(--line);
+  }
+  .news:first-child{border-top:1px solid var(--line);}
+  .news time{font-size:12.5px;color:var(--muted);font-family:ui-monospace,monospace;flex:0 0 auto;}
+  .news h3{font-size:15.5px;font-weight:600;margin-bottom:4px;}
+  .news p{font-size:13px;color:var(--muted);margin:0;}
+  .news .badge{
+    font-size:11px;padding:2px 9px;border-radius:999px;
+    background:rgba(74,214,196,.13);color:var(--acc3);flex:0 0 auto;
+  }
+
+  /* ---------- FAQ ---------- */
+  details.faq{
+    border:1px solid var(--line);border-radius:12px;
+    background:var(--bg2);padding:0;margin-bottom:12px;overflow:hidden;
+  }
+  details.faq summary{
+    list-style:none;cursor:pointer;padding:16px 20px;
+    font-size:14.5px;font-weight:600;display:flex;align-items:center;gap:12px;
+    transition:.2s;
+  }
+  details.faq summary::-webkit-details-marker{display:none;}
+  details.faq summary::before{
+    content:"+";font-size:17px;color:var(--acc);font-weight:800;
+    width:18px;flex:0 0 auto;text-align:center;
+  }
+  details.faq[open] summary::before{content:"–";}
+  details.faq summary:hover{background:rgba(255,255,255,.03);}
+  details.faq .ans{padding:0 20px 18px 50px;font-size:13.5px;color:var(--muted);}
+  .faq-cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 20px;align-items:start;}
+
+  /* ---------- 投稿/联系 ---------- */
+  .submit-band{
+    border:1px solid var(--line);border-radius:22px;
+    background:
+      radial-gradient(600px 240px at 90% 0%, rgba(255,211,77,.16), transparent 70%),
+      linear-gradient(150deg,#1e2431,#171b25);
+    padding:38px 40px;display:grid;grid-template-columns:minmax(0,1fr) auto;
+    gap:26px;align-items:center;
+  }
+  .submit-band h2{font-size:clamp(21px,2.4vw,28px);margin-bottom:10px;}
+  .submit-band p{font-size:14px;color:var(--muted);margin:0;max-width:58ch;}
+  .submit-actions{display:flex;gap:12px;flex-wrap:wrap;}
+
+  /* ---------- 页脚 ---------- */
+  footer.site{
+    border-top:1px solid var(--line);
+    background:linear-gradient(180deg,#121620,#0d1017);
+    padding:56px 0 26px;margin-top:24px;
+  }
+  .foot-grid{
+    display:grid;grid-template-columns:minmax(0,1.5fr) repeat(3,minmax(0,1fr));
+    gap:34px;padding-bottom:36px;border-bottom:1px solid var(--line);
+  }
+  .foot-brand p{font-size:13px;color:var(--muted);margin:14px 0 0;max-width:38ch;}
+  .foot-col h4{font-size:13px;letter-spacing:.14em;color:#c8cedb;margin-bottom:14px;}
+  .foot-col li{font-size:13px;color:var(--muted);margin-bottom:9px;}
+  .foot-col a:hover{color:var(--acc);}
+  .copyright{
+    padding-top:22px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
+    font-size:12.5px;color:#7c8496;
+  }
+
+  /* ---------- 弹窗 / Toast / 回到顶部 ---------- */
+  .modal-mask{
+    position:fixed;inset:0;background:rgba(6,8,12,.72);backdrop-filter:blur(4px);
+    z-index:120;display:none;align-items:center;justify-content:center;padding:24px;
+  }
+  .modal-mask.show{display:flex;animation:fadein .25s;}
+  .modal{
+    width:min(560px,100%);background:var(--bg2);border:1px solid var(--line);
+    border-radius:18px;padding:28px;max-height:82vh;overflow:auto;
+  }
+  .modal h3{font-size:19px;margin-bottom:14px;}
+  .modal p{font-size:13.8px;color:var(--muted);}
+  .modal .close{float:right;font-size:20px;color:var(--muted);line-height:1;padding:0 4px;}
+  .modal .close:hover{color:var(--ink);}
+  .modal textarea,.modal input[type=text]{
+    width:100%;background:var(--bg);border:1px solid var(--line);
+    border-radius:10px;padding:11px 13px;color:var(--ink);font-family:inherit;
+    font-size:13.5px;margin:8px 0 14px;outline:none;resize:vertical;
+  }
+  .modal textarea:focus,.modal input[type=text]:focus{border-color:var(--acc);}
+  .modal .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:8px;}
+  .toast{
+    position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+    background:#f2f0e9;color:#151821;font-size:13.5px;font-weight:700;
+    padding:11px 22px;border-radius:999px;z-index:200;
+    opacity:0;pointer-events:none;transition:.3s;
+    box-shadow:0 18px 40px -18px rgba(0,0,0,.8);
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+  .to-top{
+    position:fixed;right:26px;bottom:26px;width:46px;height:46px;border-radius:14px;
+    background:var(--acc);color:#1a1206;display:grid;place-items:center;
+    font-size:18px;font-weight:800;z-index:100;
+    opacity:0;pointer-events:none;transition:.28s;
+    box-shadow:0 14px 30px -14px rgba(255,107,74,.9);
+  }
+  .to-top.show{opacity:1;pointer-events:auto;}
+  .to-top:hover{background:var(--acc2);transform:translateY(-3px);}
+
+  /* ---------- 响应式 ---------- */
+  @media (max-width:980px){
+    .hero-grid,.focus-grid,.board-wrap,.author-grid,.quotes,.faq-cols,.submit-band{
+      grid-template-columns:minmax(0,1fr);
+    }
+    .topic-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
+    .foot-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
+    .submit-band{padding:30px 24px;}
+    .search input{width:110px;}
+  }
+  @media (max-width:760px){
+    :root{--head-h:104px;}
+    .burger{display:flex;}
+    .head-inner{flex-wrap:wrap;gap:12px;padding:12px 0;}
+    nav.main{
+      order:5;flex:1 0 100%;display:none;
+      border-top:1px solid var(--line);padding-top:10px;
+    }
+    nav.main.open{display:block;}
+    nav.main ul{flex-direction:column;gap:2px;}
+    nav.main a{padding:9px 12px;border-radius:10px;}
+    .head-tools{margin-left:auto;}
+    .head-tools .btn-ghost{display:none;}
+    .hero{padding:36px 0 24px;}
+    section{padding:44px 0;}
+    .topic-grid{grid-template-columns:minmax(0,1fr);}
+    .stats{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;}
+    .stat b{font-size:20px;}
+    .foot-grid{grid-template-columns:minmax(0,1fr);gap:26px;}
+    .news{grid-template-columns:auto minmax(0,1fr);}
+    .news .badge{display:none;}
+    .to-top{right:16px;bottom:16px;}
+    details.faq .ans{padding-left:20px;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- ================= S1 吸顶：公告条 + 页头 ================= -->
+<div class="sticky-top">
+  <div class="notice">
+    <div class="wrap">
+      <span class="tag">官方发布</span>
+      <div class="notice-track" id="noticeTrack">
+        <span class="on"><b>「丁冬哚哚理伦片·冬日影像季」</b>正式启动，12月新增 46 部原创高清作品，投稿入口已开放报名。</span>
+        <span>新功能上线：创作者后台支持一键下载 4K 正版片源，并提供剪辑思路与标题建议。</span>
+        <span>「丁冬哚哚理伦片」社区口碑榜第 12 期更新，本期收录 120 条真实用户评价。</span>
+      </div>
+    </div>
+  </div>
+
+  <header class="site">
+    <div class="wrap head-inner">
+      <a class="brand" href="#top" aria-label="丁冬哚哚理伦片官方网站首页">
+        <svg viewBox="0 0 64 64" aria-hidden="true">
+          <rect width="64" height="64" rx="14" fill="#1f2533"/>
+          <circle cx="22" cy="25" r="7" fill="#ff6b4a"/>
+          <circle cx="42" cy="25" r="7" fill="#ffd34d"/>
+          <path d="M21 40h22M26 50h12" stroke="#f2f0e9" stroke-width="4" stroke-linecap="round"/>
+        </svg>
+        <span class="brand-name">丁冬哚哚<small>LI LUN PIAN</small></span>
+      </a>
+
+      <nav class="main" id="mainNav" aria-label="主导航">
+        <ul>
+          <li><a href="#brand">品牌首页</a></li>
+          <li><a href="#hot">热门影像</a></li>
+          <li><a href="#topics">专题企划</a></li>
+          <li><a href="#creators">创作者</a></li>
+          <li><a href="#rank">口碑榜单</a></li>
+          <li><a href="#news">企业动态</a></li>
+          <li><a href="#faq">帮助中心</a></li>
+        </ul>
+      </nav>
+
+      <div class="head-tools">
+        <div class="search">
+          <input type="text" id="searchInput" placeholder="搜索影像 / 创作者" aria-label="搜索影像或创作者">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+        <button class="btn-ghost" type="button" data-open="submit">我要投稿</button>
+        <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false"><span></span></button>
+      </div>
+    </div>
+  </header>
+</div>
+
+<main id="top">
+  <div class="wrap"><div class="search-feedback" id="searchFeedback" role="status"></div></div>
+
+  <!-- ================= S2 品牌首屏 ================= -->
+  <section class="hero" id="brand">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><i></i>丁冬哚哚理伦片 · 官方网站</span>
+        <h1>丁冬哚哚理伦片：<em>原创高清影像</em>的品牌官网</h1>
+        <p class="lead">一家持续运营的视频内容企业，把真实的记录、专业的表达与社区的活力放进同一条时间线，让每一次上传都值得被认真看见。</p>
+        <div class="intro-block">
+          作为国内领先的<b>丁冬哚哚理伦片</b>品牌，我们深耕原创影像与垂直领域内容，致力于为创作者与企业搭建高品质内容生态。平台以正版高清片源、严格的品质审核与温暖的社区口碑为底座，坚持官方发布、用户至上的原则，让精品内容与真实表达共同成长。
+        </div>
+        <div class="hero-actions">
+          <a class="btn-main" href="#hot">观看热门影像</a>
+          <a class="btn-line" href="#creators">认识创作者</a>
+          <button class="btn-line" type="button" data-open="inspire">创作灵感</button>
+        </div>
+        <div class="stats">
+          <div class="stat"><b data-count="1860">1,860</b><span>正版高清作品</span></div>
+          <div class="stat"><b data-count="92">92 万</b><span>社区注册用户</span></div>
+          <div class="stat"><b data-count="640">640+</b><span>签约创作者</span></div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="frame">
+          <img src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 550'%3E%3Cdefs%3E%3ClinearGradient id='sky' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23243046'/%3E%3Cstop offset='1' stop-color='%230f131c'/%3E%3C/linearGradient%3E%3ClinearGradient id='sun' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23ffd34d'/%3E%3Cstop offset='1' stop-color='%23ff6b4a'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='550' fill='url(%23sky)'/%3E%3Ccircle cx='580' cy='180' r='96' fill='url(%23sun)' opacity='.9'/%3E%3Cg stroke='%234ad6c4' stroke-width='2' opacity='.55' fill='none'%3E%3Cpath d='M0 400 Q130 330 260 392 T520 384 T800 340'/%3E%3Cpath d='M0 452 Q150 386 300 444 T600 432 T800 396'/%3E%3C/g%3E%3Cg fill='%231b2130'%3E%3Cpath d='M0 470 L120 330 L250 470 Z'/%3E%3Cpath d='M180 480 L330 300 L500 480 Z'/%3E%3Cpath d='M470 490 L620 340 L800 490 Z'/%3E%3C/g%3E%3Cg fill='%23ff6b4a' opacity='.85'%3E%3Crect x='90' y='120' width='10' height='54' rx='5'/%3E%3Crect x='112' y='96' width='10' height='78' rx='5'/%3E%3Crect x='134' y='138' width='10' height='36' rx='5'/%3E%3C/g%3E%3Cg fill='%23f2f0e9' opacity='.9'%3E%3Ccircle cx='470' cy='120' r='4'/%3E%3Ccircle cx='510' cy='96' r='3'/%3E%3Ccircle cx='700' cy='90' r='4'/%3E%3Ccircle cx='740' cy='140' r='3'/%3E%3C/g%3E%3Crect x='0' y='500' width='800' height='50' fill='%230c1017'/%3E%3C/svg%3E"
+               alt="丁冬哚哚理伦片冬日影像季主视觉：暖阳与山峦剪影构成品牌片头画面">
+        </div>
+        <div class="hero-caption">
+          <strong>冬日影像季 · 主视觉</strong>
+          <span>原创 / 正版 / 高清 4K</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= S3 焦点内容 + 热门视频流 ================= -->
+  <section id="hot" class="anchor-offset">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">FOCUS / 热门影像</span>
+          <h2>本周焦点：<span>丁冬哚哚理伦片</span>精选内容</h2>
+          <p>聚焦有细节的原创作品，把镜头交给真实的人与真实的生活现场。</p>
+        </div>
+        <button class="link-more" type="button" data-open="submit">上传你的作品 →</button>
+      </div>
+
+      <div class="focus-grid">
+        <article class="focus-card">
+          <div class="thumb">
+            <img src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 450'%3E%3Cdefs%3E%3ClinearGradient id='g1' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%232b3448'/%3E%3Cstop offset='1' stop-color='%23474a6e'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='450' fill='url(%23g1)'/%3E%3Crect x='60' y='250' width='680' height='150' rx='10' fill='%23182032' opacity='.7'/%3E%3Cg fill='%23ffd34d'%3E%3Crect x='110' y='200' width='52' height='200' rx='6'/%3E%3Crect x='180' y='160' width='52' height='240' rx='6'/%3E%3Crect x='250' y='228' width='52' height='172' rx='6'/%3E%3C/g%3E%3Cg fill='%23ff6b4a'%3E%3Crect x='320' y='120' width='52' height='280' rx='6'/%3E%3Crect x='390' y='186' width='52' height='214' rx='6'/%3E%3C/g%3E%3Cg fill='%234ad6c4'%3E%3Crect x='460' y='248' width='52' height='152' rx='6'/%3E%3Crect x='530' y='170' width='52' height='230' rx='6'/%3E%3C/g%3E%3Ccircle cx='680' cy='110' r='58' fill='none' stroke='%23ffd34d' stroke-width='3' opacity='.75'/%3E%3Cpath d='M666 92 l30 18 -30 18 z' fill='%23ffd34d'/%3E%3C/svg%3E"
+                 alt="焦点作品《冬日影像季：老街的四十六个清晨》封面画面">
+            <span class="play-badge">
+              <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 1l9 5-9 5z" fill="#ffd34d"/></svg>
+              4K 正片 · 18:42
+            </span>
+          </div>
+          <div class="focus-body">
+            <div class="tagrow">
+              <span class="tag">城市探索</span>
+              <span class="tag t2">品牌故事</span>
+              <span class="tag">日常记录</span>
+            </div>
+            <h3>冬日影像季：老街的四十六个清晨</h3>
+            <p>跟着丁冬哚哚理伦片摄制组，在一条即将翻新的老街蹲守四十六天，记录早点摊、修鞋铺与晨练老人如何把平凡的日子过成一部口述史。全片以自然光拍摄，保留原声，是平台本季最受好评的精品内容之一。</p>
+            <div class="meta-row">
+              <span class="who"><span class="avatar-xs" style="background:#ffd34d;">林</span>林见于</span>
+              <span>播放 42.6 万</span>
+              <span>点赞 1.8 万</span>
+              <span>收藏 9,204</span>
+              <div class="actions">
+                <button class="act" type="button" data-like>♡ <span>1.8万</span></button>
+                <button class="act" type="button" data-save>☆ 收藏</button>
+                <button class="act" type="button" data-copy>⧉ 复制链接</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <div class="vlist">
+          <article class="vitem">
+            <div>
+              <h4>《一碗面的十道工序》——社区面馆的后厨全记录</h4>
+              <p>从和面到泼油泼辣子，完整拆解一碗手工面的时间成本，含 3 个家用可复刻步骤。</p>
+              <div class="tagrow"><span class="tag">美食烹饪</span><span class="tag t2">经验分享</span></div>
+              <div class="meta-row">
+                <span class="who"><span class="avatar-xs" style="background:#ff6b4a;">周</span>周小满</span>
+                <span>播放 26.3 万</span>
+                <div class="actions">
+                  <button class="act" type="button" data-like>♡ <span>6,412</span></button>
+                  <button class="act" type="button" data-save>☆</button>
+                </div>
+              </div>
+            </div>
+            <span class="idx">01</span>
+          </article>
+
+          <article class="vitem">
+            <div>
+              <h4>把二十平米的出租屋改成可以拍片的书房</h4>
+              <p>预算 3,200 元，收纳、补光与收音一次讲清楚，附带完整采购清单与踩坑记录。</p>
+              <div class="tagrow"><span class="tag t2">家居收纳</span><span class="tag">实用技巧</span></div>
+              <div class="meta-row">
+                <span class="who"><span class="avatar-xs" style="background:#4ad6c4;">何</span>何以安</span>
+                <span>播放 19.8 万</span>
+                <div class="actions">
+                  <button class="act" type="button" data-like>♡ <span>5,187</span></button>
+                  <button class="act" type="button" data-save>☆</button>
+                </div>
+              </div>
+            </div>
+            <span class="idx">02</span>
+          </article>
+
+          <article class="vitem">
+            <div>
+              <h4>访谈：拍了十二年记录片的她，怎么理解"真实"</h4>
+              <p>四十分钟长谈，聊器材退让、被摄者关系与剪辑伦理，是本期口碑最高的深度内容。</p>
+              <div class="tagrow"><span class="tag">人物访谈</span><span class="tag t2">行业观察</span></div>
+              <div class="meta-row">
+                <span class="who"><span class="avatar-xs" style="background:#b9a4ff;">苏</span>苏未晚</span>
+                <span>播放 15.2 万</span>
+                <div class="actions">
+                  <button class="act" type="button" data-like>♡ <span>4,903</span></button>
+                  <button class="act" type="button" data-save>☆</button>
+                </div>
+              </div>
+            </div>
+            <span class="idx">03</span>
+          </article>
+
+          <article class="vitem">
+            <div>
+              <h4>城市骑行地图：沿河三十公里的六个休整点</h4>
+              <p>实测坡度、补给与拍摄机位，适合周末半日，附可下载的 GPX 路线说明。</p>
+              <div class="tagrow"><span class="tag">户外活动</span><span class="tag t2">旅行见闻</span></div>
+              <div class="meta-row">
+                <span class="who"><span class="avatar-xs" style="background:#8fd3ff;">陆</span>陆野行</span>
+                <span>播放 12.7 万</span>
+                <div class="actions">
+                  <button class="act" type="button" data-like>♡ <span>3,265</span></button>
+                  <button class="act" type="button" data-save>☆</button>
+                </div>
+              </div>
+            </div>
+            <span class="idx">04</span>
+          </article>
+
+          <article class="vitem">
+            <div>
+              <h4>一条视频从脚本到成片：我们拆了自己的片子</h4>
+              <p>展示分镜表、粗剪版本与终版对照，讲清"删掉什么"比"拍什么"更关键。</p>
+              <div class="tagrow"><span class="tag">创作幕后</span><span class="tag t2">教程干货</span></div>
+              <div class="meta-row">
+                <span class="who"><span class="avatar-xs" style="background:#ffb08f;">程</span>程一帧</span>
+                <span>播放 10.4 万</span>
+                <div class="actions">
+                  <button class="act" type="button" data-like>♡ <span>2,914</span></button>
+                  <button class="act" type="button" data-save>☆</button>
+                </div>
+              </div>
+            </div>
+            <span class="idx">05</span>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= S4 专题企划 ================= -->
+  <section id="topics" class="anchor-offset">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">SERIES / 专题企划</span>
+          <h2><span>丁冬哚哚理伦片</span>的三个长期企划</h2>
+          <p>专题由平台编辑部与创作者共同运营，按月更新，可追更、可投票、可报名参与。</p>
+        </div>
+      </div>
+
+      <div class="topic-grid">
+        <article class="topic">
+          <span class="status">持续更新中 · 第 6 期</span>
+          <h3>《在地四十天》城市记录计划</h3>
+          <p>把镜头固定在一座城市的老街区，用四十天做一次缓慢的影像取样，保留原声与方言。</p>
+          <ul>
+            <li>第 4 期：菜市场里的三种吆喝</li>
+            <li>第 5 期：老理发店的最后一把椅子</li>
+            <li>第 6 期：雨天的公交站台群像</li>
+          </ul>
+        </article>
+
+        <article class="topic">
+          <span class="status">开放报名 · 本期 38 人</span>
+          <h3>《一镜到底》创作者挑战赛</h3>
+          <p>限定单镜头完成三分钟叙事，评审从结构、声音与情绪三个维度打分，优秀作品进入官方片单。</p>
+          <ul>
+            <li>参赛须知与器材对照表</li>
+            <li>上期冠军作品完整复盘</li>
+            <li>评委点评：为什么它赢了</li>
+          </ul>
+        </article>
+
+        <article class="topic">
+          <span class="status">已完结 · 共 9 集</span>
+          <h3>《手作九讲》非遗与日常手艺</h3>
+          <p>从竹编到木作，从修复到装帧，九位匠人各自讲一门手艺，也讲手艺如何养活一个人。</p>
+          <ul>
+            <li>第 3 集：一张纸的七十二道工序</li>
+            <li>第 6 集：修补旧书的人</li>
+            <li>第 9 集：把木屑留在地上</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= M15 品牌深度解析 / 关键词解析 ================= -->
+  <section id="depth">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">INSIGHT / 深度解析</span>
+          <h2>读懂<span>丁冬哚哚理伦片</span>：一个视频品牌的四层底色</h2>
+          <p>从内容标准到社区机制，这一节完整解释我们如何持续运营一个值得信赖的原创影像平台。</p>
+        </div>
+      </div>
+
+      <div style="display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:34px;align-items:start;" class="depth-grid">
+        <div>
+          <h3 style="font-size:18px;margin-bottom:10px;">一、内容标准：为什么"理伦片"要先立规矩</h3>
+          <p style="font-size:14.5px;color:#c6ccd8;margin:0 0 20px;">
+            「理伦片」在丁冬哚哚的语境里，指的不是某种单一类型，而是一套对影像的伦理与逻辑要求：人物关系要交代清楚，事实来源要可追溯，剪辑不能为了情绪牺牲真实。平台对每一部投稿执行三级审核，初审看版权与素材来源，复审看叙事完整性，终审由编辑部与外部顾问共同评估价值取向。我们不追求最短路径的爆款，而是把"看完之后愿意再看第二遍"作为精品内容的基本门槛。这套标准落地为三条硬性规范：所有引用素材须标注出处；涉及未成年人须取得监护人书面同意；涉及医疗、金融等专业内容须由持证者出镜或署名。正因如此，丁冬哚哚理伦片的片库规模增长得不算最快，但用户复看率长期保持在行业前列，这也是"值得信赖"四个字最实际的来源。
+          </p>
+
+          <h3 style="font-size:18px;margin-bottom:10px;">二、创作者生态：从投稿到被看见的完整路径</h3>
+          <p style="font-size:14.5px;color:#c6ccd8;margin:0 0 20px;">
+            平台把创作者成长拆成可执行的四个阶段：上传、诊断、共研、分发。新人首次上传后 48 小时内会得到一份结构化诊断，包含画质、收音、节奏与标题四个分项，由系统与人工共同给出。进入共研阶段后，创作者可以加入按月组织的线上看片会，与同领域作者交换粗剪意见；通过共研的作品进入分发池，享受官方频道的推荐位与专题收录。我们同时提供脚本灵感库、标题建议器与剪辑思路清单，这些工具不替代创作，只负责把创作者从技术细节里解放出来。截至目前，丁冬哚哚理伦片已有 640 余位签约创作者，覆盖城市记录、美食、手作、户外、访谈等十余个垂直领域，其中近三成作者从普通用户成长为年度推荐作者。
+          </p>
+
+          <h3 style="font-size:18px;margin-bottom:10px;">三、社区机制：让评价成为内容的一部分</h3>
+          <p style="font-size:14.5px;color:#c6ccd8;margin:0 0 20px;">
+            评论区不是附庸。我们把用户评价分为观感、信息补充与创作建议三类，鼓励长评与具体指正，反对空泛的吹捧与无依据的贬损。每季度平台会整理"口碑榜"，只统计完整观看后提交的评价，并对异常刷分做剔除处理。社区里活跃着一批被称为"看片员"的资深用户，他们会在片尾补充背景资料、勘误细节、推荐延伸阅读，这些补充有时比正片更长。正是这种真实的来回，让丁冬哚哚理伦片的内容生态具备自我修正的能力：创作者得到反馈，用户得到解释，平台得到更准确的品质判断。用户至上不是一句口号，而是把评价权重真正交回给看完的人。
+          </p>
+
+          <h3 style="font-size:18px;margin-bottom:10px;">四、长期主义：一个品牌如何陪伴用户成长</h3>
+          <p style="font-size:14.5px;color:#c6ccd8;margin:0;">
+            视频品牌的寿命，取决于它是否愿意陪用户走得足够久。丁冬哚哚理伦片坚持每年做一次片库盘点，主动下架画质不达标或语境已过时的作品，并把原因公开写进更新日志；坚持给完结专题做索引页，让三年后的人仍能顺着线索找回来；坚持在每次改版时保留旧版入口至少一个版本周期。这些做法在数据上并不讨巧，却构成了品牌故事里最扎实的部分。我们相信，行业领先不是靠一次爆发，而是靠持续运营中那些别人懒得做的笨功夫。丁冬哚哚理伦片愿意继续做这些笨功夫，也欢迎更多创作者与企业加入，共同把原创、正版、高清的影像标准往前推一小步。
+          </p>
+        </div>
+
+        <aside style="border:1px solid var(--line);border-radius:18px;background:var(--bg2);padding:26px 24px;">
+          <span class="kicker" style="color:var(--acc2);">内容坐标</span>
+          <h3 style="font-size:17px;margin-bottom:16px;">四个词，读懂我们的取舍</h3>
+          <ul style="display:flex;flex-direction:column;gap:16px;">
+            <li>
+              <strong style="color:var(--acc);font-size:14px;">原创</strong>
+              <p style="font-size:13px;color:var(--muted);margin:4px 0 0;">拒绝搬运与拼接，每部作品可追溯到拍摄者与拍摄时间。</p>
+            </li>
+            <li>
+              <strong style="color:var(--acc2);font-size:14px;">正版</strong>
+              <p style="font-size:13px;color:var(--muted);margin:4px 0 0;">音乐、字体、素材全部授权留档，商业使用可开具授权说明。</p>
+            </li>
+            <li>
+              <strong style="color:var(--acc3);font-size:14px;">高清</strong>
+              <p style="font-size:13px;color:var(--muted);margin:4px 0 0;">重点作品提供 4K 片源，移动端自适应码率，弱网也能顺畅观看。</p>
+            </li>
+            <li>
+              <strong style="color:#b9a4ff;font-size:14px;">社区</strong>
+              <p style="font-size:13px;color:var(--muted);margin:4px 0 0;">评价、勘误与共研并存，让内容在讨论中变得更准确。</p>
+            </li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= S5 创作者矩阵 ================= -->
+  <section id="creators" class="anchor-offset">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">CREATORS / 创作者矩阵</span>
+          <h2>和<span>丁冬哚哚理伦片</span>一起长期创作的人</h2>
+          <p>他们来自不同城市与行业，共同点是愿意为一段影像多花几天时间。</p>
+        </div>
+        <button class="link-more" type="button" data-open="author">查看完整名录 →</button>
+      </div>
+
+      <div class="author-grid">
+        <article class="author">
+          <div class="avatar" style="background:linear-gradient(140deg,#ffd34d,#ff8a3d);">林</div>
+          <div>
+            <h3>林见于</h3>
+            <div class="field">城市记录 · 口述史影像</div>
+            <p>在旧城区拍了七年，习惯带一支定焦镜头和一台录音笔。相信慢下来的画面自己会说话，擅长把陌生人变成愿意讲长故事的人。</p>
+            <div class="nums"><span>作品 <b>126</b></span><span>粉丝 <b>18.4 万</b></span><span>签约 <b>4 年</b></span></div>
+            <button class="link-more" style="margin-top:10px;" type="button" data-open="author">作者简介</button>
+          </div>
+        </article>
+
+        <article class="author">
+          <div class="avatar" style="background:linear-gradient(140deg,#ff6b4a,#b9a4ff);">周</div>
+          <div>
+            <h3>周小满</h3>
+            <div class="field">美食烹饪 · 后厨纪实</div>
+            <p>做过八年厨房，现在把灶台搬进镜头。她的片子油烟味很重，步骤拆得极细，评论区常有人照着做出第一碗成功的面。</p>
+            <div class="nums"><span>作品 <b>98</b></span><span>粉丝 <b>22.1 万</b></span><span>签约 <b>5 年</b></span></div>
+            <button class="link-more" style="margin-top:10px;" type="button" data-open="author">作者简介</button>
+          </div>
+        </article>
+
+        <article class="author">
+          <div class="avatar" style="background:linear-gradient(140deg,#4ad6c4,#8fd3ff);">何</div>
+          <div>
+            <h3>何以安</h3>
+            <div class="field">家居收纳 · 小空间改造</div>
+            <p>建筑师出身，专注二十平米以下的居住方案。习惯先画平面图再动镜头，讲解条理清楚，被观众称为"最会算尺寸的作者"。</p>
+            <div class="nums"><span>作品 <b>74</b></span><span>粉丝 <b>15.7 万</b></span><span>签约 <b>3 年</b></span></div>
+            <button class="link-more" style="margin-top:10px;" type="button" data-open="author">作者简介</button>
+          </div>
+        </article>
+
+        <article class="author">
+          <div class="avatar" style="background:linear-gradient(140deg,#b9a4ff,#ff6b4a);">苏</div>
+          <div>
+            <h3>苏未晚</h3>
+            <div class="field">人物访谈 · 行业观察</div>
+            <p>前媒体记者，做长访谈超过十二年。提问不急，善于在沉默处等待答案，作品常被用作高校纪录片课程的讨论素材。</p>
+            <div class="nums"><span>作品 <b>61</b></span><span>粉丝 <b>11.3 万</b></span><span>签约 <b>4 年</b></span></div>
+            <button class="link-more" style="margin-top:10px;" type="button" data-open="author">作者简介</button>
+          </div>
+        </article>
+
+        <article class="author">
+          <div class="avatar" style="background:linear-gradient(140deg,#8fd3ff,#4ad6c4);">陆</div>
+          <div>
+            <h3>陆野行</h3>
+            <div class="field">户外活动 · 城市骑行</div>
+            <p>周末必出门的骑行爱好者，路线视频会给坡度、补给与机位三项打分。拒绝摆拍，摔车片段也照常保留在成片里。</p>
+            <div class="nums"><span>作品 <b>87</b></span><span>粉丝 <b>13.9 万</b></span><span>签约 <b>2 年</b></span></div>
+            <button class="link-more" style="margin-top:10px;" type="button" data-open="author">作者简介</button>
+          </div>
+        </article>
+
+        <article class="author">
+          <div class="avatar" style="background:linear-gradient(140deg,#ffb08f,#ffd34d);">程</div>
+          <div>
+            <h3>程一帧</h3>
+            <div class="field">创作幕后 · 剪辑教程</div>
+            <p>剪辑师，习惯把自己的工作流完整公开，包括被砍掉的版本。教程偏向可执行，每期结尾留一份清单供人下载使用。</p>
+            <div class="nums"><span>作品 <b>112</b></span><span>粉丝 <b>16.5 万</b></span><span>签约 <b>5 年</b></span></div>
+            <button class="link-more" style="margin-top:10px;" type="button" data-open="author">作者简介</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= S6 数据榜单 ================= -->
+  <section id="rank" class="anchor-offset">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">RANK / 口碑榜单</span>
+          <h2><span>丁冬哚哚理伦片</span>第 12 期数据榜单</h2>
+          <p>榜单只统计完整观看后提交的评价，异常数据由系统与人工双重剔除。</p>
+        </div>
+      </div>
+
+      <div class="board-wrap">
+        <div class="board">
+          <h3><i></i>本周热度榜</h3>
+          <ol>
+            <li>冬日影像季：老街的四十六个清晨 <span>42.6 万</span></li>
+            <li>一碗面的十道工序 <span>26.3 万</span></li>
+            <li>二十平米出租屋改造记 <span>19.8 万</span></li>
+            <li>拍了十二年记录片的她 <span>15.2 万</span></li>
+            <li>沿河三十公里的六个休整点 <span>12.7 万</span></li>
+            <li>一条视频从脚本到成片 <span>10.4 万</span></li>
+          </ol>
+        </div>
+
+        <div class="board">
+          <h3><i></i>新人榜 · 值得关注</h3>
+          <ol>
+            <li>沈舟也 · 夜班便利店的常客 <span>新人 6 周</span></li>
+            <li>阿禾手记 · 一支笔的一天 <span>新人 9 周</span></li>
+            <li>许间白 · 老式收音机修复 <span>新人 4 周</span></li>
+            <li>乔北堤 · 海边风力的记录 <span>新人 11 周</span></li>
+            <li>叶拾光 · 旧照片翻新实验 <span>新人 7 周</span></li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= S6 用户评价 ================= -->
+  <section id="reviews" class="anchor-offset">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">VOICES / 用户评价</span>
+          <h2>关于<span>丁冬哚哚理伦片</span>，社区里的人这样说</h2>
+          <p>评价长短不一，角度各异，我们保留它们原本的样子。</p>
+        </div>
+        <span class="stars" aria-label="综合评分四点八分">★★★★★ 4.8 / 5</span>
+      </div>
+
+      <div class="quotes">
+        <article class="quote">
+          <p>看了《老街的四十六个清晨》，最打动我的是片尾那位修鞋师傅说"我这把椅子还能再用十年"。没有煽情配乐，就是原声，反而让人坐得住。这大概就是丁冬哚哚理伦片和其他平台最大的不同。</p>
+          <div class="from"><span class="avatar-xs" style="background:#ffd34d;">陈</span>陈默然 · 完整观看后评价</div>
+        </article>
+
+        <article class="quote">
+          <p>作为从业者，我更在意版权是否清晰。这里的每部片都能看到素材来源，商用授权也能开证明，这点对我们的项目非常关键，省了很多沟通成本。</p>
+          <div class="from"><span class="avatar-xs" style="background:#4ad6c4;">许</span>许工 · 品牌内容负责人</div>
+        </article>
+
+        <article class="quote">
+          <p>教程类内容讲得实在，尤其是剪辑那几期，把"删掉什么"讲透了。我照着做了一版，时长压掉两分钟，节奏明显好了，感谢作者。</p>
+          <div class="from"><span class="avatar-xs" style="background:#b9a4ff;">李</span>李半山 · 个人创作者</div>
+        </article>
+
+        <article class="quote">
+          <p>唯一的建议是希望户外类路线片能提供更清晰的离线版，山里信号不好，加载偶尔卡。不过客服反馈得挺快，第二天就回复了处理进度。</p>
+          <div class="from"><span class="avatar-xs" style="background:#8fd3ff;">赵</span>赵野 · 骑行爱好者</div>
+        </article>
+
+        <article class="quote">
+          <p>我妈妈六十多岁，会用这个平台看手作和戏曲相关的内容。界面字大、按钮清楚，她说比别的软件好点，愿意自己点开看。这点挺难得。</p>
+          <div class="from"><span class="avatar-xs" style="background:#ffb08f;">王</span>王念 · 长期用户</div>
+        </article>
+
+        <article class="quote">
+          <p>投稿三次，前两次都收到了具体的诊断意见，不是"继续加油"这种套话。第三次终于进了专题，那种被认真对待的感觉，比涨粉更让人想继续拍。</p>
+          <div class="from"><span class="avatar-xs" style="background:#ff6b4a;">顾</span>顾斯年 · 签约创作者</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= M10 企业动态 ================= -->
+  <section id="news" class="anchor-offset">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">NEWS / 企业动态</span>
+          <h2><span>丁冬哚哚理伦片</span>官方发布与内容更新</h2>
+          <p>产品、规则与片库的每一次变化，都会在这里留下记录。</p>
+        </div>
+      </div>
+
+      <div class="news-list">
+        <article class="news">
+          <time>2026.11.28</time>
+          <div>
+            <h3>冬日影像季正式启动，新增 46 部原创高清作品</h3>
+            <p>本期以"慢下来"为主题，收录城市记录、手作与访谈三类作品，同步开放挑战赛报名。</p>
+          </div>
+          <span class="badge">官方发布</span>
+        </article>
+
+        <article class="news">
+          <time>2026.11.19</time>
+          <div>
+            <h3>创作者后台升级：支持一键下载 4K 正版片源</h3>
+            <p>签约作者可在后台导出带授权标记的成片与素材清单，商业合作流程进一步缩短。</p>
+          </div>
+          <span class="badge">产品更新</span>
+        </article>
+
+        <article class="news">
+          <time>2026.11.06</time>
+          <div>
+            <h3>内容审核细则修订，明确引用素材标注要求</h3>
+            <p>新版细则要求所有第三方素材标注出处与授权状态，细则全文已在帮助中心公示。</p>
+          </div>
+          <span class="badge">规则修订</span>
+        </article>
+
+        <article class="news">
+          <time>2026.10.22</time>
+          <div>
+            <h3>片库年度盘点完成，主动下架 27 部作品</h3>
+            <p>下架原因包括画质不达标与语境过时，具体清单与说明已写入更新日志，可查证。</p>
+          </div>
+          <span class="badge">片库维护</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= S7 FAQ + 投稿 ================= -->
+  <section id="faq" class="anchor-offset">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">HELP / 帮助中心</span>
+          <h2>关于<span>丁冬哚哚理伦片</span>的常见问题</h2>
+          <p>投稿、授权与观看相关的疑问，大多能在这里找到答案。</p>
+        </div>
+      </div>
+
+      <div class="faq-cols">
+        <details class="faq" open>
+          <summary>如何向丁冬哚哚理伦片投稿？</summary>
+          <div class="ans">点击页面任意"我要投稿"按钮填写基本信息与作品链接即可。建议先阅读投稿须知，确认素材授权与出镜同意书齐备，初审通常在 48 小时内返回结果。</div>
+        </details>
+
+        <details class="faq">
+          <summary>平台对画质有什么要求？</summary>
+          <div class="ans">建议上传 1080P 以上片源，重点作品可提交 4K 母版。音频需单独轨道，避免混音过载。画质不达标是初审退回最常见的原因之一。</div>
+        </details>
+
+        <details class="faq">
+          <summary>我能把平台作品用于商业项目吗？</summary>
+          <div class="ans">需另行取得授权。签约作者的作品可在作者主页提交商用申请，平台会在三个工作日内回复并出具授权说明，未授权的二次使用将被追责。</div>
+        </details>
+
+        <details class="faq">
+          <summary>为什么有的旧作品被下架了？</summary>
+          <div class="ans">年度盘点时，画质明显落后或语境已过时的作品会被主动下架，原因与清单都写在更新日志中。我们更愿意保持片库的可信度，而不是只追求数量。</div>
+        </details>
+
+        <details class="faq">
+          <summary>如何成为签约创作者？</summary>
+          <div class="ans">连续发布三部以上原创作品并通过共研环节后，可在后台提交签约申请。评审关注内容稳定性与版权合规，与粉丝量无关，新人同样有机会。</div>
+        </details>
+
+        <details class="faq">
+          <summary>观看时遇到卡顿怎么办？</summary>
+          <div class="ans">平台采用自适应码率，弱网会自动降级。若持续卡顿，可在播放器设置中切换清晰度，或通过帮助中心提交设备与网络信息，我们会跟进排查。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= M13 联系 / 投稿 ================= -->
+  <section id="join" class="anchor-offset" style="padding-top:0;">
+    <div class="wrap">
+      <div class="submit-band">
+        <div>
+          <h2>把你的下一部片子，交给<span style="color:var(--acc2);">丁冬哚哚理伦片</span></h2>
+          <p>我们提供投稿诊断、共研看片会与官方分发位。无论你是刚拿起相机的新人，还是持续创作多年的作者，这里都留了一个位置给你。</p>
+        </div>
+        <div class="submit-actions">
+          <button class="btn-main" type="button" data-open="submit">立即投稿报名</button>
+          <button class="btn-line" type="button" data-open="contact">联系我们</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ================= S8 页脚 ================= -->
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="brand">
+          <svg viewBox="0 0 64 64" aria-hidden="true" style="width:34px;height:34px;">
+            <rect width="64" height="64" rx="14" fill="#1f2533"/>
+            <circle cx="22" cy="25" r="7" fill="#ff6b4a"/>
+            <circle cx="42" cy="25" r="7" fill="#ffd34d"/>
+            <path d="M21 40h22M26 50h12" stroke="#f2f0e9" stroke-width="4" stroke-linecap="round"/>
+          </svg>
+          <span class="brand-name">丁冬哚哚<small>LI LUN PIAN</small></span>
+        </div>
+        <p>丁冬哚哚理伦片官方网站 · 专注原创正版高清影像，持续运营值得信赖的视频内容生态，与创作者和用户共同成长。</p>
+      </div>
+
+      <div class="foot-col">
+        <h4>内容</h4>
+        <ul>
+          <li><a href="#hot">热门影像</a></li>
+          <li><a href="#topics">专题企划</a></li>
+          <li><a href="#rank">口碑榜单</a></li>
+          <li><a href="#depth">品牌解析</a></li>
+        </ul>
+      </div>
+
+      <div class="foot-col">
+        <h4>创作</h4>
+        <ul>
+          <li><a href="#creators">创作者矩阵</a></li>
+          <li><a href="#join">投稿入口</a></li>
+          <li><a href="#faq">帮助中心</a></li>
+          <li><a href="#news">企业动态</a></li>
+        </ul>
+      </div>
+
+      <div class="foot-col">
+        <h4>关于</h4>
+        <ul>
+          <li><a href="#brand">品牌简介</a></li>
+          <li><a href="#reviews">用户评价</a></li>
+          <li><a href="#join">商务合作</a></li>
+          <li><a href="#faq">授权说明</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="copyright">
+      <span>© 2026 丁冬哚哚理伦片 官方网站 · 版权所有 · 持续运营中</span>
+      <span>备案号：沪ICP备2026000000号-1 · 网络文化经营许可</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ================= 弹窗 / Toast / 回到顶部 ================= -->
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="close" type="button" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">投稿</h3>
+    <div id="modalBody" style="font-size:13.8px;color:var(--muted);"></div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 公告条轮播 ---------- */
+  var track = document.getElementById('noticeTrack');
+  var slides = track ? Array.prototype.slice.call(track.children) : [];
+  var sIdx = 0;
+  if (slides.length > 1) {
+    setInterval(function(){
+      slides[sIdx].classList.remove('on');
+      sIdx = (sIdx + 1) % slides.length;
+      slides[sIdx].classList.add('on');
+    }, 4200);
+  }
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var burger = document.getElementById('burger');
+  var mainNav = document.getElementById('mainNav');
+  burger.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if (e.target.tagName === 'A' && window.innerWidth <= 760) {
+      mainNav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 搜索前端反馈 ---------- */
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var feedback = document.getElementById('searchFeedback');
+  var KEYWORDS = ['老街','城市','美食','访谈','骑行','剪辑','手作','家居','冬日','投稿','作者','榜单','纪录片'];
+
+  function doSearch(){
+    var q = (searchInput.value || '').trim();
+    if (!q) {
+      feedback.textContent = '请输入关键词，例如"老街""剪辑""骑行"，我们帮你定位相关影像与创作者。';
+      feedback.classList.add('show');
+      return;
+    }
+    var hit = KEYWORDS.filter(function(k){ return q.indexOf(k) > -1 || k.indexOf(q) > -1; });
+    if (hit.length) {
+      feedback.textContent = '已在丁冬哚哚理伦片片库中找到与「' + q + '」相关的内容方向：' + hit.join('、') + '。相关影像与创作者已在下方板块标出，可继续浏览。';
+    } else {
+      feedback.textContent = '暂未匹配到「' + q + '」的直接条目。你可以尝试更短的关键词，或点击"我要投稿"提交你希望看到的内容方向。';
+    }
+    feedback.classList.add('show');
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if (e.key === 'Enter') { e.preventDefault(); doSearch(); }
+  });
+
+  /* ---------- 点赞 / 收藏 ---------- */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('[data-like]');
+    if (likeBtn) {
+      var span = likeBtn.querySelector('span');
+      var liked = likeBtn.classList.toggle('liked');
+      var raw = (span ? span.textContent : '').replace(/[^\d.]/g,'');
+      if (span && raw) {
+        var num = parseFloat(raw);
+        if (!isNaN(num)) {
+          var next = liked ? num + 0.1 : Math.max(0, num - 0.1);
+          var unit = (span.textContent.indexOf('万') > -1) ? '万' : '';
+          span.textContent = (unit ? next.toFixed(1) : Math.round(next).toLocaleString()) + unit;
+        }
+      }
+      showToast(liked ? '已点赞，感谢支持原创内容' : '已取消点赞');
+      return;
+    }
+
+    var saveBtn = e.target.closest('[data-save]');
+    if (saveBtn) {
+      var saved = saveBtn.classList.toggle('saved');
+      if (saved) { saveBtn.textContent = '★ 已收藏'; }
+      else { saveBtn.textContent = saveBtn.textContent.indexOf('★') > -1 ? '☆ 收藏' : '☆'; }
+      showToast(saved ? '已加入我的收藏，随时可回看' : '已移出收藏');
+      return;
+    }
+
+    var copyBtn = e.target.closest('[data-copy]');
+    if (copyBtn) {
+      var link = '丁冬哚哚理伦片 · 冬日影像季专题页';
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(link).then(function(){
+          showToast('链接已复制，可分享给朋友');
+        }).catch(function(){
+          showToast('复制失败，请手动选择内容');
+        });
+      } else {
+        showToast('链接已生成，可长按复制');
+      }
+      return;
+    }
+  });
+
+  /* ---------- 弹窗 ---------- */
+  var mask = document.getElementById('modalMask');
+  var mTitle = document.getElementById('modalTitle');
+  var mBody = document.getElementById('modalBody');
+
+  var MODALS = {
+    submit: {
+      title: '投稿报名 · 丁冬哚哚理伦片',
+      html: '<p>填写以下信息，编辑部将在两个工作日内与你联系。素材授权与出镜同意书请一并准备。</p>' +
+            '<input type="text" placeholder="你的昵称 / 创作团队名">' +
+            '<input type="text" placeholder="作品标题（可先用暂定名）">' +
+            '<textarea rows="3" placeholder="用两三句话说明片子的内容与拍摄周期"></textarea>' +
+            '<div class="row"><button class="btn-main" type="button" data-toast="投稿信息已提交，请留意站内通知">提交</button>' +
+            '<button class="btn-line" type="button" data-close>稍后再说</button></div>'
+    },
+    contact: {
+      title: '联系我们',
+      html: '<p>内容合作、商用授权与媒体沟通，请通过以下方式联系丁冬哚哚理伦片官方团队。</p>' +
+            '<p style="color:#e6e9f1;">合作邮箱：official@dingdongduoduo.example<br>工作时间：周一至周五 10:00–18:30<br>授权说明：商用需提前提交用途与发布渠道</p>' +
+            '<div class="row"><button class="btn-main" type="button" data-toast="已记录你的联系意向">我已了解</button>' +
+            '<button class="btn-line" type="button" data-close>关闭</button></div>'
+    },
+    author: {
+      title: '创作者名录说明',
+      html: '<p>丁冬哚哚理伦片现有签约创作者 640 余位，覆盖城市记录、美食烹饪、家居收纳、人物访谈、户外活动、剪辑教程等十余个垂直领域。</p>' +
+            '<p>每位作者主页均展示作品数、粉丝数、擅长领域与完整简介，并支持直接发起商用授权申请。名录按月更新，新晋作者标注加入时间。</p>' +
+            '<div class="row"><button class="btn-main" type="button" data-close>返回浏览</button></div>'
+    },
+    inspire: {
+      title: '创作灵感 · 脚本与标题建议',
+      html: '<p>三个可以直接动手的方向，来自本周编辑部看片会：</p>' +
+            '<p style="color:#e6e9f1;">1. 拍一件你用了五年以上的物品，讲它为什么还留着。<br>' +
+            '2. 记录一个陌生人完成一件小事的过程，全程不采访。<br>' +
+            '3. 把一段十分钟素材剪成三分钟，删掉所有解释性旁白。</p>' +
+            '<p>需要更细的剪辑思路与标题结构，可下载本期灵感清单。</p>' +
+            '<div class="row"><button class="btn-main" type="button" data-toast="灵感清单已为你标记，可在后台下载">下载清单</button>' +
+            '<button class="btn-line" type="button" data-close>关闭</button></div>'
+    }
+  };
+
+  function openModal(key){
+    var data = MODALS[key];
+    if (!data) { return; }
+    mTitle.textContent = data.title;
+    mBody.innerHTML = data.html;
+    mask.classList.add('show');
+  }
+  function closeModal(){ mask.classList.remove('show'); }
+
+  document.addEventListener('click', function(e){
+    var openBtn = e.target.closest('[data-open]');
+    if (openBtn) {
+      e.preventDefault();
+      openModal(openBtn.getAttribute('data-open'));
+      return;
+    }
+    if (e.target.closest('[data-close]') || e.target === mask || e.target.id === 'modalClose') {
+      closeModal();
+      return;
+    }
+    var toastBtn = e.target.closest('[data-toast]');
+    if (toastBtn) {
+      showToast(toastBtn.getAttribute('data-toast'));
+      closeModal();
+    }
+  });
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape') { closeModal(); }
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if (window.scrollY > 520) { toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, { passive:true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+})();
+</script>
+</body>
+  </html>
